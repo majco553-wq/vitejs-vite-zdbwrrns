@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + React</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+export default function ElektroPohotovostPraha() {
+  return (
+    <div className="min-h-screen bg-white text-slate-900">
+      <header className="border-b border-slate-200 bg-white/95 backdrop-blur sticky top-0 z-20">
+        <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+          <div>
+            <div className="text-xl font-bold tracking-tight">Elektro pohotovost Praha</div>
+            <div className="text-sm text-slate-500">Rychlé výjezdy po Praze a okolí</div>
+          </div>
+          <a
+            href="tel:+420123456789"
+            className="rounded-2xl bg-slate-900 text-white px-5 py-3 text-sm font-semibold shadow-sm hover:opacity-90 transition"
+          >
+            Zavolat nyní
+          </a>
+        </div>
+      </header>
+
+      <main>
+        <section className="bg-gradient-to-b from-slate-50 to-white">
+          <div className="max-w-6xl mx-auto px-6 py-20 grid lg:grid-cols-2 gap-10 items-center">
+            <div>
+              <div className="inline-flex items-center rounded-full border border-amber-300 bg-amber-50 px-4 py-1.5 text-sm font-medium text-amber-800 mb-6">
+                Nonstop pomoc při poruchách elektroinstalace
+              </div>
+              <h1 className="text-4xl md:text-5xl font-bold leading-tight tracking-tight">
+                Elektro pohotovost v Praze
+              </h1>
+              <p className="mt-6 text-lg text-slate-600 leading-8 max-w-xl">
+                Rychlý příjezd při výpadku elektřiny, zkratu, nefunkčních zásuvkách,
+                jističích, osvětlení nebo jiných závadách. Pomůžeme v bytech,
+                domech, kancelářích i provozovnách.
+              </p>
+
+              <div className="mt-8 flex flex-col sm:flex-row gap-4">
+                <a
+                  href="tel:+420123456789"
+                  className="rounded-2xl bg-slate-900 text-white px-6 py-4 text-base font-semibold text-center shadow hover:opacity-90 transition"
+                >
+                  Tel: +420 778 037 541
+                </a>
+                <a
+                  href="#sluzby"
+                  className="rounded-2xl border border-slate-300 px-6 py-4 text-base font-semibold text-center hover:bg-slate-50 transition"
+                >
+                  Zobrazit služby
+                </a>
+              </div>
+
+              <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+                <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-sm">
+                  <div className="font-semibold">Rychlý výjezd</div>
+                  <div className="text-slate-500 mt-1">Praha a blízké okolí</div>
+                </div>
+                <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-sm">
+                  <div className="font-semibold">Nonstop provoz</div>
+                  <div className="text-slate-500 mt-1">Ve dne i v noci</div>
+                </div>
+                <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-sm">
+                  <div className="font-semibold">Byty i firmy</div>
+                  <div className="text-slate-500 mt-1">Domácnosti i komerční prostory</div>
+                </div>
+              </div>
+            </div>
+
+            <div className="rounded-3xl border border-slate-200 bg-slate-900 text-white p-8 shadow-2xl">
+              <div className="text-sm uppercase tracking-[0.2em] text-slate-300">Kdy volat</div>
+              <h2 className="mt-3 text-2xl font-bold">Pomůžeme například s těmito problémy</h2>
+              <div className="mt-6 space-y-4 text-slate-200">
+                {[
+                  'Vypadává jistič nebo proudový chránič',
+                  'Nefungují zásuvky, světla nebo sporák',
+                  'Cítíte zápach spáleniny z rozvodů',
+                  'Došlo ke zkratu nebo výpadku části bytu',
+                  'Potřebujete rychlou opravu po poruše',
+                ].map((item) => (
+                  <div key={item} className="rounded-2xl bg-white/5 border border-white/10 px-4 py-3">
+                    {item}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="sluzby" className="py-20">
+          <div className="max-w-6xl mx-auto px-6">
+            <div className="max-w-2xl">
+              <h2 className="text-3xl font-bold tracking-tight">Naše služby</h2>
+              <p className="mt-4 text-slate-600 leading-7">
+                Zajišťujeme rychlé zásahy i běžné elektro práce pro domácnosti,
+                SVJ, pronajímatele, kanceláře a menší provozovny.
+              </p>
+            </div>
+
+            <div className="mt-10 grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+              {[
+                {
+                  title: 'Poruchy a havárie',
+                  text: 'Diagnostika závad, opravy výpadků, zkratů a nefunkčních okruhů.',
+                },
+                {
+                  title: 'Jističe a rozvaděče',
+                  text: 'Výměna jističů, kontrola rozvaděčů a odstranění přetížení.',
+                },
+                {
+                  title: 'Zásuvky a osvětlení',
+                  text: 'Opravy a výměny zásuvek, vypínačů, svítidel a připojení spotřebičů.',
+                },
+                {
+                  title: 'Menší elektro práce',
+                  text: 'Dodělávky, úpravy rozvodů a rychlá pomoc při akutních problémech.',
+                },
+              ].map((service) => (
+                <div key={service.title} className="rounded-3xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition bg-white">
+                  <h3 className="text-xl font-semibold">{service.title}</h3>
+                  <p className="mt-3 text-slate-600 leading-7">{service.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="py-20 bg-slate-50 border-y border-slate-200">
+          <div className="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-10 items-start">
+            <div>
+              <h2 className="text-3xl font-bold tracking-tight">Proč si vybrat právě nás</h2>
+              <div className="mt-8 space-y-5">
+                {[
+                  'Rychlá komunikace a domluva po telefonu',
+                  'Výjezdy po celé Praze',
+                  'Zkušenosti s byty, domy i provozovnami',
+                  'Srozumitelné řešení a férový přístup',
+                ].map((point) => (
+                  <div key={point} className="flex items-start gap-3">
+                    <div className="mt-1 h-3 w-3 rounded-full bg-slate-900" />
+                    <p className="text-slate-700 leading-7">{point}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="rounded-3xl bg-white border border-slate-200 p-8 shadow-sm">
+              <h3 className="text-2xl font-bold">Kontakt</h3>
+              <p className="mt-4 text-slate-600 leading-7">
+                Máte poruchu nebo potřebujete rychlý výjezd? Zavolejte a stručně popište problém.
+              </p>
+
+              <div className="mt-8 space-y-4">
+                <div>
+                  <div className="text-sm text-slate-500">Telefon</div>
+                  <a href="tel:+420123456789" className="text-xl font-semibold hover:underline">
+                    +420 778 037 541
+                  </a>
+                </div>
+                <div>
+                  <div className="text-sm text-slate-500">E-mail</div>
+                  <a href="mailto:info@elektropohotovostpraha.cz" className="text-xl font-semibold hover:underline break-all">
+                    bulkomario.elmont@gmail.com
+                  </a>
+                </div>
+                <div>
+                  <div className="text-sm text-slate-500">Oblast působení</div>
+                  <div className="text-lg font-semibold">Praha a okolí</div>
+                </div>
+              </div>
+
+              <a
+                href="tel:+420123456789"
+                className="mt-8 inline-block rounded-2xl bg-slate-900 text-white px-6 py-4 text-base font-semibold shadow hover:opacity-90 transition"
+              >
+                Zavolat elektro pohotovost
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer className="py-8">
+        <div className="max-w-6xl mx-auto px-6 text-sm text-slate-500 flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between">
+          <div>© 2026 Mário Elmont</div>
+          <div>Rychlá pomoc při poruchách elektroinstalace</div>
+        </div>
+      </footer>
+    </div>
+  );
+}
